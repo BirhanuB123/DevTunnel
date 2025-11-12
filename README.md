@@ -24,7 +24,6 @@ A real-time communication platform built for developers, featuring chat rooms, c
 ### Prerequisites
 
 - Node.js 18+ and npm
-- A Supabase account ([sign up free](https://supabase.com))
 
 ### Setup
 
@@ -34,36 +33,19 @@ A real-time communication platform built for developers, featuring chat rooms, c
 npm install
 ```
 
-2. **Create a Supabase project:**
-
-   - Go to [https://app.supabase.com](https://app.supabase.com)
-   - Create a new project
-   - Wait for the database to be ready
-
-3. **Set up the database schema:**
-
-   - In your Supabase project, go to the SQL Editor
-   - Copy the contents of `supabase/schema.sql`
-   - Run the SQL to create tables, policies, and triggers
-
-4. **Configure environment variables:**
+2. **Configure environment variables:**
 
    - Copy `.env.local.example` to `.env.local`
    - Get your Supabase URL and anon key from Project Settings > API
    - Update `.env.local` with your credentials:
 
-   ```env
-   NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
-   ```
-
-5. **Enable GitHub OAuth (optional):**
+3. **Enable GitHub OAuth (optional):**
 
    - In Supabase: Authentication > Providers > GitHub
    - Create a GitHub OAuth App
    - Add the callback URL and credentials to Supabase
 
-6. **Run the development server:**
+4. **Run the development server:**
 
 ```bash
 npm run dev
@@ -106,11 +88,7 @@ devtunnel/
 │   ├── room/             # Room & messaging components
 │   └── ui/               # Reusable UI components
 ├── lib/                  # Utilities and configurations
-│   ├── supabase/         # Supabase client setup
-│   └── types.ts          # TypeScript types
-└── supabase/
-    └── schema.sql        # Database schema
-
+    └── types.ts          # TypeScript types
 ```
 
 ## Database Schema
@@ -126,9 +104,6 @@ All tables use Row-Level Security (RLS) for data protection.
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## License
-
-MIT
 
 ## Support
 
